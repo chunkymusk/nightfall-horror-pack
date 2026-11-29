@@ -1,4 +1,4 @@
-# Credits — ToeHorror pack
+# Credits — Nightfall Horror Pack
 
 Every sound and image in this pack is either Creative Commons Zero (CC0 / CC0 1.0)
 or original work created for this pack. No ripped game assets and no private data

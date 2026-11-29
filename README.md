@@ -1,21 +1,44 @@
-# ToeHorror pack
+# Nightfall Horror Pack
 
-A Minecraft Java Edition **26.3** resource pack for the ToeJumpscare plugin on the
-private ToeHUB server. It adds horror sound events and original 2D jumpscare
-sprites (plus texture overlays) under the `toejumpscare` namespace.
+A Minecraft Java Edition **26.3** resource pack for atmospheric horror: original
+high-resolution faces and figures, texture overlays, and a library of scare and
+ambient sounds. It is designed to be served from a Paper (or similar) server as
+an optional client pack.
 
-The playable pack is `ToeHorror-pack.zip`, published as a GitHub Release asset
+<p align="center">
+  <img src="sources/images/previews/pack_icon_preview.jpg" width="280" alt="Nightfall Horror Pack icon">
+</p>
+
+The playable pack is published as `NightfallHorror-pack.zip` on the
+[Releases](https://github.com/chunkymusk/nightfall-horror-pack/releases) page,
 so `server.properties` can point at a public direct-download URL.
+
+## Features
+
+- **Sounds** — 14 events covering ambient tension (heartbeat, breath, creak,
+  drone, whisper, distant scream, footsteps, door creak, knock), factory cues
+  (vent bang, warped music box, giggle), and scare stingers. Every event is
+  mono 44.1 kHz Ogg Vorbis, and **none define a `subtitle`**, so on-screen
+  captions will not give a scare away.
+- **Faces and figures** — six original characters, each with a 1024×1024
+  close-up face and a full-body figure, as flat item models for `ItemDisplay`
+  jumpscares.
+- **Overlays** — six original transparent 1024×1024 textures (blood, scratches,
+  grime, vignette, static, cracks), also usable as item-display layers.
+
+Asset identifiers stay under the `toejumpscare` namespace so an existing
+companion plugin can keep using the same sound and item-model ids. Those
+internal ids are not a display name; they are left unchanged on purpose.
 
 ## Pack format
 
 Verified against the [Minecraft Wiki pack.mcmeta page](https://minecraft.wiki/w/Pack.mcmeta)
-and the 26.3 resource pack format **97.1**:
+for the 26.3 resource pack format **97.1**:
 
 ```json
 {
   "pack": {
-    "description": "ToeHUB horror pack",
+    "description": "Nightfall Horror Pack",
     "min_format": [97, 1],
     "max_format": 97
   }
@@ -30,9 +53,8 @@ below 65.
 
 ### Sounds
 
-Play with `/playsound toejumpscare:<key> master @s` (or from the plugin via
-Adventure `Key.key("toejumpscare", "<key>")`). **No event has a `subtitle`**,
-so on-screen captions will not give a scare away.
+Play with `/playsound toejumpscare:<key> master @s` (or from a plugin via
+Adventure `Key.key("toejumpscare", "<key>")`):
 
 - `toejumpscare:ambient.heartbeat`
 - `toejumpscare:ambient.breath`
@@ -49,7 +71,7 @@ so on-screen captions will not give a scare away.
 - `toejumpscare:scare.sting`
 - `toejumpscare:scare.scream`
 
-Files are mono 44.1 kHz Ogg Vorbis. See `CREDITS.md` for sources and licenses.
+See `CREDITS.md` for sources and licenses.
 
 ### Item models
 
@@ -83,21 +105,41 @@ Overlay ids (transparent texture overlays, also usable as ItemDisplay layers):
 - `toejumpscare:overlay_static`
 - `toejumpscare:overlay_cracks`
 
+### Previews
+
+Original figure sprites included in the pack:
+
+<p align="center">
+  <img src="sources/images/previews/slender_preview.jpg" width="220" alt="Faceless figure">
+  <img src="sources/images/previews/granny_preview.jpg" width="220" alt="Elderly woman figure">
+  <img src="sources/images/previews/freddy_preview.jpg" width="220" alt="Decayed animatronic bear">
+  <img src="sources/images/previews/huggy_preview.jpg" width="220" alt="Tall blue-furred creature">
+</p>
+
+<p align="center">
+  <img src="sources/images/previews/slender_face_preview.jpg" width="280" alt="Faceless close-up, used as a jumpscare sprite">
+</p>
+
 ## Server install
 
-Set these in `server.properties` (SHA-1 and URL come from the GitHub Release):
+Set these in `server.properties`. The URL and SHA-1 come from the
+[latest GitHub Release](https://github.com/chunkymusk/nightfall-horror-pack/releases/latest)
+and are also recorded in `HOSTING.md`:
 
 ```
 resource-pack=<direct release asset URL>
-resource-pack-sha1=<sha1 of ToeHorror-pack.zip>
+resource-pack-sha1=<sha1 of NightfallHorror-pack.zip>
 require-resource-pack=false
-resource-pack-prompt=ToeHUB horror pack (optional, used by jumpscares)
+resource-pack-prompt=Nightfall Horror Pack (optional)
 ```
 
-Players can decline. The plugin should keep its vanilla fallbacks for anyone
-who does not load the pack.
+Players can decline. A companion plugin should keep vanilla fallbacks for
+anyone who does not load the pack.
 
-## License
+## License and credits
 
-See `CREDITS.md`. Third-party sounds are CC0. Original art and synthesized
-sounds in this pack are also CC0.
+Third-party sounds are [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+Original art, synthesized sounds, models, overlays, and documentation in this
+repository are also dedicated to the public domain under CC0 1.0.
+
+See `LICENSE` and `CREDITS.md` for the full source list.

@@ -59,7 +59,7 @@ def main() -> None:
     # supported_formats: those are required only when supporting formats < 65.
     pack_mcmeta = {
         "pack": {
-            "description": "ToeHUB horror pack",
+            "description": "Nightfall Horror Pack",
             "min_format": [97, 1],
             "max_format": 97,
         }
@@ -129,7 +129,7 @@ def main() -> None:
         tex_dir = TEX_OVER if is_overlay else TEX_ITEM
         write(tex_dir / f"{name}.png.mcmeta", json.dumps(mcmeta, indent=2))
 
-    credits = r'''# Credits — ToeHorror pack
+    credits = r'''# Credits — Nightfall Horror Pack
 
 Every sound and image in this pack is either Creative Commons Zero (CC0 / CC0 1.0)
 or original work created for this pack. No ripped game assets and no private data
@@ -203,13 +203,12 @@ available as flat item models for ItemDisplay layering:
 '''
     write(ROOT / "CREDITS.md", credits)
 
-    readme = r'''# ToeHorror pack
+    readme = r'''# Nightfall Horror Pack
 
-A Minecraft Java Edition **26.3** resource pack for the ToeJumpscare plugin on the
-private ToeHUB server. It adds horror sound events and original 2D jumpscare
-sprites (plus texture overlays) under the `toejumpscare` namespace.
+A Minecraft Java Edition **26.3** resource pack that adds horror sound events and original 2D jumpscare
+sprites (plus texture overlays). Asset ids remain under the `toejumpscare` namespace for plugin compatibility.
 
-The playable pack is `ToeHorror-pack.zip`, published as a GitHub Release asset
+The playable pack is `NightfallHorror-pack.zip`, published as a GitHub Release asset
 so `server.properties` can point at a public direct-download URL.
 
 ## Pack format
@@ -220,7 +219,7 @@ and the 26.3 resource pack format **97.1**:
 ```json
 {
   "pack": {
-    "description": "ToeHUB horror pack",
+    "description": "Nightfall Horror Pack",
     "min_format": [97, 1],
     "max_format": 97
   }
@@ -294,9 +293,9 @@ Set these in `server.properties` (SHA-1 and URL come from the GitHub Release):
 
 ```
 resource-pack=<direct release asset URL>
-resource-pack-sha1=<sha1 of ToeHorror-pack.zip>
+resource-pack-sha1=<sha1 of NightfallHorror-pack.zip>
 require-resource-pack=false
-resource-pack-prompt=ToeHUB horror pack (optional, used by jumpscares)
+resource-pack-prompt=Nightfall Horror Pack (optional)
 ```
 
 Players can decline. The plugin should keep its vanilla fallbacks for anyone
@@ -311,7 +310,7 @@ sounds in this pack are also CC0.
 
     gitignore = "\n".join([
         "*.zip",
-        "ToeHorror-pack.zip",
+        "NightfallHorror-pack.zip",
         ".DS_Store",
         "sources/images/previews/",
         "",
