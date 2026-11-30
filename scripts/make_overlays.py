@@ -7,12 +7,11 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-OUT = Path("/workspace/toehorror-pack/assets/toejumpscare/textures/overlay")
-PREV = Path("/workspace/toehorror-pack/sources/images/previews")
-SRC = Path("/workspace/toehorror-pack/sources/images/overlays")
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "assets/nightfall/textures/overlay"
+PREV = ROOT / "sources/previews"
 OUT.mkdir(parents=True, exist_ok=True)
 PREV.mkdir(parents=True, exist_ok=True)
-SRC.mkdir(parents=True, exist_ok=True)
 SIZE = 1024
 RNG = np.random.default_rng(20261129)
 
@@ -21,7 +20,6 @@ def save(name: str, im: Image.Image) -> None:
     im = im.convert("RGBA")
     dest = OUT / f"{name}.png"
     im.save(dest, "PNG", optimize=True)
-    im.save(SRC / f"{name}.png", "PNG")
     # preview on mid grey
     bg = Image.new("RGBA", im.size, (90, 90, 90, 255))
     bg.alpha_composite(im)

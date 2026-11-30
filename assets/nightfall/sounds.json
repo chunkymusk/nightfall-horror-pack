@@ -1,0 +1,119 @@
+{
+  "ambient.heartbeat": {
+    "sounds": [
+      {
+        "name": "nightfall:ambient/heartbeat"
+      }
+    ]
+  },
+  "ambient.breath": {
+    "sounds": [
+      {
+        "name": "nightfall:ambient/breath"
+      }
+    ]
+  },
+  "ambient.creak": {
+    "sounds": [
+      {
+        "name": "nightfall:ambient/creak"
+      }
+    ]
+  },
+  "ambient.drone": {
+    "sounds": [
+      {
+        "name": "nightfall:ambient/drone",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "ambient.whisper": {
+    "sounds": [
+      {
+        "name": "nightfall:ambient/whisper"
+      }
+    ]
+  },
+  "ambient.scream_distant": {
+    "sounds": [
+      {
+        "name": "nightfall:ambient/scream_distant",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "ambient.footsteps": {
+    "sounds": [
+      {
+        "name": "nightfall:ambient/footsteps"
+      }
+    ]
+  },
+  "ambient.door_creak": {
+    "sounds": [
+      {
+        "name": "nightfall:ambient/door_creak"
+      }
+    ]
+  },
+  "ambient.knock": {
+    "sounds": [
+      {
+        "name": "nightfall:ambient/knock"
+      }
+    ]
+  },
+  "ambient.door_slam": {
+    "sounds": [
+      {
+        "name": "nightfall:ambient/door_slam"
+      }
+    ]
+  },
+  "factory.vent_bang": {
+    "sounds": [
+      {
+        "name": "nightfall:factory/vent_bang",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "factory.musicbox": {
+    "sounds": [
+      {
+        "name": "nightfall:factory/musicbox",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "factory.giggle": {
+    "sounds": [
+      {
+        "name": "nightfall:factory/giggle"
+      }
+    ]
+  },
+  "scare.sting": {
+    "sounds": [
+      {
+        "name": "nightfall:scare/sting"
+      }
+    ]
+  },
+  "scare.scream": {
+    "sounds": [
+      {
+        "name": "nightfall:scare/scream"
+      }
+    ]
+  },
+  "scare.chase": {
+    "sounds": [
+      {
+        "name": "nightfall:scare/chase",
+        "attenuation_distance": 32
+      }
+    ]
+  }
+}

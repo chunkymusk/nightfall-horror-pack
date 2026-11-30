@@ -2,20 +2,22 @@
 
 Public GitHub release of the playable pack:
 
-- **URL:** https://github.com/chunkymusk/nightfall-horror-pack/releases/download/v1.0.1/NightfallHorror-pack.zip
-- **SHA-1:** `f22b62a2bfbc91f1cbe84242f7526c6c997f8490`
-- **Size:** 12,089,858 bytes
-- **Tag:** v1.0.1
+- **URL:** https://github.com/chunkymusk/nightfall-horror-pack/releases/download/v1.1.0/Nightfall-pack-1.1.0.zip
+- **SHA-1:** `d54a485b4dbd59c6658ee90c135642d08d6d34e5`
+- **Size:** 2,234,085 bytes
+- **Tag:** v1.1.0 (for the Nightfall plugin 1.3.0)
 
-`server.properties` example:
+`server.properties`:
 
 ```
-resource-pack=https://github.com/chunkymusk/nightfall-horror-pack/releases/download/v1.0.1/NightfallHorror-pack.zip
-resource-pack-sha1=f22b62a2bfbc91f1cbe84242f7526c6c997f8490
+resource-pack=https://github.com/chunkymusk/nightfall-horror-pack/releases/download/v1.1.0/Nightfall-pack-1.1.0.zip
+resource-pack-sha1=d54a485b4dbd59c6658ee90c135642d08d6d34e5
 require-resource-pack=false
 resource-pack-prompt=Nightfall Horror Pack (optional)
 ```
 
 The SHA-1 is of the release zip itself. Do not re-zip the folder or the hash will change.
+`scripts/build_pack.py --zip` rebuilds the identical zip from the committed files.
 
-The earlier v1.0.0 release remains published so existing server download links continue to work. Prefer the v1.0.1 URL and hash above for new installs.
+Releases v1.0.0 and v1.0.1 stay published so old links keep working, but they use the earlier
+namespace and do not work with Nightfall 1.3.0. Use v1.1.0.
